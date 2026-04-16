@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAISON DE MODE | Luxury Women's Wear</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)); }
+        .product-card:hover .quick-add { transform: translateY(0); opacity: 1; }
+        .quick-add { transform: translateY(20px); opacity: 0; transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-[#FDFCFB] text-slate-900">
+
+    <div class="bg-black text-white text-center py-2 text-xs tracking-widest uppercase">
+        Complimentary shipping on orders over $200
+    </div>
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#" class="hover:text-rose-600 transition">NEW ARRIVALS</a>
+                <a href="#" class="hover:text-rose-600 transition">COLLECTIONS</a>
+                <a href="#" class="hover:text-rose-600 transition">STORY</a>
+            </div>
+            
+            <div class="text-2xl font-bold tracking-[0.2em] serif italic">MAISON</div>
+
+            <div class="flex items-center space-x-5">
+                <i data-lucide="search" class="w-5 h-5 cursor-pointer"></i>
+                <i data-lucide="user" class="w-5 h-5 cursor-pointer"></i>
+                <div class="relative cursor-pointer">
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    <span class="absolute -top-2 -right-2 bg-rose-500 text-white text-[10px] rounded-full w-4 h-4 flex items-center justify-center">2</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-[85vh] flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=2070" 
+             class="absolute inset-0 w-full h-full object-cover" alt="Hero Image">
+        <div class="absolute inset-0 hero-gradient"></div>
+        <div class="relative text-center text-white px-4">
+            <p class="uppercase tracking-[0.4em] mb-4 text-sm">Spring / Summer 2026</p>
+            <h1 class="serif text-5xl md:text-7xl mb-8">The Ethereal Collection</h1>
+            <a href="#" class="inline-block border border-white px-10 py-4 hover:bg-white hover:text-black transition duration-300 tracking-widest text-sm">
+                SHOP NOW
+            </a>
+        </div>
+    </section>
+
+    <section class="py-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto px-6">
+        <div class="text-center p-6">
+            <div class="flex justify-center mb-4"><i data-lucide="gem" class="w-8 h-8 text-rose-400"></i></div>
+            <h3 class="serif text-xl mb-2">Sustainable Luxury</h3>
+            <p class="text-sm text-gray-500 italic">Ethically sourced fabrics designed to last a lifetime.</p>
+        </div>
+        <div class="text-center p-6 border-x border-gray-100">
+            <div class="flex justify-center mb-4"><i data-lucide="truck" class="w-8 h-8 text-rose-400"></i></div>
+            <h3 class="serif text-xl mb-2">Global Express</h3>
+            <p class="text-sm text-gray-500 italic">Worldwide shipping within 3-5 business days.</p>
+        </div>
+        <div class="text-center p-6">
+            <div class="flex justify-center mb-4"><i data-lucide="heart" class="w-8 h-8 text-rose-400"></i></div>
+            <h3 class="serif text-xl mb-2">Personal Styling</h3>
+            <p class="text-sm text-gray-500 italic">Complimentary virtual consultations with our experts.</p>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 py-12">
+        <div class="flex justify-between items-end mb-10">
+            <h2 class="serif text-3xl">Selected Pieces</h2>
+            <a href="#" class="text-sm border-b border-black pb-1 hover:text-rose-600 hover:border-rose-600 transition">View All</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="product-card group cursor-pointer">
+                <div class="relative overflow-hidden aspect-[3/4] bg-gray-100 mb-4">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover">
+                    <button class="quick-add absolute bottom-4 left-4 right-4 bg-white/90 py-3 text-xs tracking-widest font-semibold hover:bg-black hover:text-white">
+                        QUICK ADD +
+                    </button>
+                </div>
+                <h4 class="text-sm font-medium">Silk Slip Midi Dress</h4>
+                <p class="text-gray-500 text-sm mt-1">$240.00</p>
+                <div class="flex space-x-2 mt-2">
+                    <div class="w-3 h-3 rounded-full bg-[#E5D3B3] border border-gray-300"></div>
+                    <div class="w-3 h-3 rounded-full bg-black"></div>
+                </div>
+            </div>
+
+            <div class="product-card group cursor-pointer">
+                <div class="relative overflow-hidden aspect-[3/4] bg-gray-100 mb-4">
+                    <img src="https://images.unsplash.com/photo-1539109132382-3bf15567548b?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover">
+                    <div class="absolute top-4 left-4 bg-rose-500 text-white px-3 py-1 text-[10px] tracking-tighter uppercase">Sold Out</div>
+                    <button class="quick-add absolute bottom-4 left-4 right-4 bg-white/90 py-3 text-xs tracking-widest font-semibold">
+                        NOTIFY ME
+                    </button>
+                </div>
+                <h4 class="text-sm font-medium">Cashmere Oversized Knit</h4>
+                <p class="text-gray-500 text-sm mt-1">$380.00</p>
+            </div>
+
+            <div class="product-card group cursor-pointer">
+                <div class="relative overflow-hidden aspect-[3/4] bg-gray-100 mb-4">
+                    <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover">
+                    <button class="quick-add absolute bottom-4 left-4 right-4 bg-white/90 py-3 text-xs tracking-widest font-semibold hover:bg-black hover:text-white">
+                        QUICK ADD +
+                    </button>
+                </div>
+                <h4 class="text-sm font-medium">Linen High-Waist Trousers</h4>
+                <p class="text-gray-500 text-sm mt-1">$195.00</p>
+            </div>
+
+            <div class="product-card group cursor-pointer">
+                <div class="relative overflow-hidden aspect-[3/4] bg-gray-100 mb-4">
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&q=80&w=1000" class="w-full h-full object-cover">
+                    <button class="quick-add absolute bottom-4 left-4 right-4 bg-white/90 py-3 text-xs tracking-widest font-semibold hover:bg-black hover:text-white">
+                        QUICK ADD +
+                    </button>
+                </div>
+                <h4 class="text-sm font-medium">Sculptural Blazer</h4>
+                <p class="text-gray-500 text-sm mt-1">$450.00</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-50 border-t border-gray-200 mt-20 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-1">
+                <div class="text-2xl font-bold tracking-[0.2em] serif italic mb-6">MAISON</div>
+                <p class="text-sm text-gray-500 leading-relaxed">Defining modern elegance since 2018. We create timeless pieces for the contemporary woman.</p>
+            </div>
+            <div>
+                <h5 class="text-xs font-bold uppercase tracking-widest mb-6">Explore</h5>
+                <ul class="text-sm space-y-4 text-gray-600">
+                    <li><a href="#" class="hover:text-black">Our Story</a></li>
+                    <li><a href="#" class="hover:text-black">Journal</a></li>
+                    <li><a href="#" class="hover:text-black">Sustainability</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-xs font-bold uppercase tracking-widest mb-6">Support</h5>
+                <ul class="text-sm space-y-4 text-gray-600">
+                    <li><a href="#" class="hover:text-black">Shipping & Returns</a></li>
+                    <li><a href="#" class="hover:text-black">Size Guide</a></li>
+                    <li><a href="#" class="hover:text-black">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-xs font-bold uppercase tracking-widest mb-6">Newsletter</h5>
+                <p class="text-xs text-gray-500 mb-4 italic">Join the circle for early access to new collections.</p>
+                <div class="flex border-b border-black py-2">
+                    <input type="email" placeholder="email@example.com" class="bg-transparent text-sm w-full outline-none">
+                    <button class="text-xs font-bold uppercase tracking-tighter">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-[10px] text-gray-400 tracking-widest">
+            &copy; 2026 MAISON DE MODE. ALL RIGHTS RESERVED.
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
